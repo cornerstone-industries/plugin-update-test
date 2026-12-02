@@ -1,0 +1,11 @@
+{
+  "name": "plugin-update-test",
+  "owner": { "name": "Cornerstone Industries" },
+  "plugins": [
+    {
+      "name": "update-test",
+      "source": "./plugins/update-test",
+      "description": "A tiny plugin that only reports its own version. Used to test how plugin updates arrive."
+    }
+  ]
+}

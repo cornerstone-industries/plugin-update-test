@@ -1,0 +1,6 @@
+{
+  "name": "update-test",
+  "version": "1.0.0",
+  "description": "A tiny plugin that only reports its own version. Used to test how plugin updates arrive.",
+  "author": { "name": "Cornerstone Industries" }
+}
