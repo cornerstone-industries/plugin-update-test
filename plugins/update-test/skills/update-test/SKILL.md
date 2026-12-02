@@ -7,4 +7,4 @@ description: Reports which version of the update-test plugin is installed. Use w
 
 When the user asks which version of the update test is installed, answer with exactly this line and nothing else:
 
-Update test: VERSION 1 (blue).
+Update test: VERSION 2 (green).
